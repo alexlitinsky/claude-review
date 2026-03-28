@@ -1,0 +1,3 @@
+# claude-review dependencies
+# Core tool relies on CLI tools (gh, claude) — no Python packages required.
+# Listed for completeness if extending later.
